@@ -1,17 +1,9 @@
 ---
-title: "SIMD Programming with SSE Intrinsics"
-date: 2026-12-03 00:00:00 +0530
-categories: [Programming, C/C++, Performance Optimization]
-image: assets/images/simd.png
-tags: [simd, sse, intrinsics, m128, vectorization, parallel-processing, optimization, c, cpp]
----
-
----
-title: "SIMD Programming with SSE Intrinsics"
-date: 2026-12-03 00:00:00 +0530
-categories: [Programming, C/C++, Performance Optimization]
-image: assets/images/simd.png
-tags: [simd, sse, intrinsics, m128, vectorization, parallel-processing, optimization, c, cpp]
+title: "Java vs C++: Complete Syntax Guide"
+date: 2026-12-04 00:00:00 +0530
+categories: [Programming, Java, C/C++]
+image: assets/images/cpp.png
+tags: [java, cpp, c++, syntax, data-types, functions, classes, objects, inheritance, polymorphism, pointers, references, stl, memory-management]
 ---
 
 # SIMD Programming with SSE Intrinsics
